@@ -1,0 +1,80 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="AdminMaster.master.cs" Inherits="Views_Admin_MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <style>
+       *
+       {
+           font-family:STXihei;
+       }
+       #left
+       {
+           color:Orange;
+           height:815px;
+           background-color:Maroon;
+       }
+       label
+       {
+           color:White;
+       }
+       td
+       {
+           background-color:Purple;
+           color:Yellow;
+       }
+    </style>
+    <link href="../../Assets/lib/css/bootstrap.rtl.min.css" rel="Stylesheet" />
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <div class="container-fluid" >
+     <div class="row">
+     <div class="col-2" id="left">
+     <div style="height:120px">
+
+     </div>
+     <div class="p-2">
+     <div class="mb-3">
+         <img src="../../Assets/Images/商店.jpg" style="height: 20px; width: 20px" />
+         <a href="Lndex.html"><label>书店购物网站</label></a>
+     </div>
+     <div class="mb-3">
+         <img src="../../Assets/Images/商店.jpg" style="height: 20px; width: 20px" />
+         <a href="Products.aspx"><label>书目</label></a>
+      </div>
+     <div class="mb-3">
+         <img src="../../Assets/Images/商店.jpg" style="height: 20px; width: 20px" />
+         <a href="Manufactorers.aspx"><label>作者</label></a>
+      </div>
+     <div class="mb-3">
+         <img src="../../Assets/Images/商店.jpg" style="height: 20px; width: 20px" />
+         <a href="Customers.aspx"><label>读者</label></a>
+      </div>
+     <div class="mb-3">
+         <img src="../../Assets/Images/商店.jpg" style="height: 20px; width: 20px" />
+         <a href="Categories.aspx"><label>类目</label></a>
+      </div>
+     <div class="mb-3">
+         <img src="../../Assets/Images/商店.jpg" style="height: 20px; width: 20px" />
+         <a href="Login.aspx"><label>退出</label></a>
+      </div>
+     </div>
+     
+      </div> 
+    <div class="col-10">
+       <form id="form2" runat="server">
+       <div>
+         <asp:ContentPlaceHolder id="MyContent" runat="server">
+        
+        </asp:ContentPlaceHolder>
+    </div>
+    </form>
+    </div>
+    </div>
+    </div>
+</body>
+</html>

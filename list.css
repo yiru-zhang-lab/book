@@ -1,0 +1,48 @@
+.kindBox{
+	padding: 10px;
+	margin: 10px 0px;
+	background-color: #fff;
+	height: auto;
+	overflow: hidden;
+}
+.kindLine{
+	display: flex;
+	flex-direction: row;
+	margin-bottom: 10px;
+}
+.kindBold{
+	width: 100px;
+	font-size: 15px;
+	font-weight: bold;
+	line-height: 25px;
+}
+.kindItemLIne{
+	flex: 1;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+}
+.kindItemLIne>.kindItemed, .kindItem:hover{
+	background-color: rgba(242, 144, 187, 0.3);
+	color: #ee0029;
+	border-radius: 15px;
+}
+.kindItem{
+	padding: 5px 15px;
+	line-height: 15px;
+	font-size: 15px;
+	margin: 0px 10px;
+	margin-bottom: 10px;
+	cursor: pointer;
+}
+.moreAction{
+	border-top: 1px solid #000;
+	text-align: center;
+}
+.moreTxt{
+	font-size: 16px;
+	width: 100px;
+	border: 1px solid #000;
+	margin: 0px auto;
+	border-top: none;
+}
